@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A step-by-step guide to building a small Flask website in IntelliJ IDEA.">
+    <title>Build a Flask Website in IntelliJ IDEA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        body {
+            background-color: #f5f7fb;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #102a43, #245b8f);
+        }
+
+        .step-number {
+            width: 2rem;
+            height: 2rem;
+            flex: 0 0 2rem;
+        }
+
+        pre {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+<body>
+<header class="hero text-white">
+    <div class="container py-5">
+        <p class="text-uppercase fw-semibold small mb-2">Python · Flask · IntelliJ IDEA</p>
+        <h1 class="display-5 fw-bold">Build your first Flask website</h1>
+        <p class="lead col-lg-8 mb-0">Create a small two-page site, share a layout between templates, and add navigation with Bootstrap.</p>
+    </div>
+</header>
+
+<main class="container py-5">
+    <section class="mb-5" aria-labelledby="setup-heading">
+        <div class="mb-4">
+            <p class="text-primary fw-semibold mb-1">Getting started</p>
+            <h2 id="setup-heading" class="h3">Set up the project</h2>
+            <p class="text-secondary mb-0">Follow these steps in IntelliJ IDEA. Python support and interpreter options can vary by edition and installed plugins.</p>
+        </div>
+
+        <div class="vstack gap-3">
+            <article class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <div class="d-flex gap-3">
+                        <span class="step-number rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center fw-bold">1</span>
+                        <div>
+                            <h3 class="h5">Create a Python project</h3>
+                            <p class="mb-0">In IntelliJ IDEA, choose <strong>New Project</strong>, select a Python project, and give it a name such as <code>flask_site</code>. If Python project options are missing, enable or install Python support for your IntelliJ setup first.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <div class="d-flex gap-3">
+                        <span class="step-number rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center fw-bold">2</span>
+                        <div>
+                            <h3 class="h5">Choose Python for this project</h3>
+                            <p class="mb-0">When IntelliJ asks which Python to use, choose one from the list. If it offers to create a virtual environment (a separate place to keep this project's add-ons), choose that. This keeps those add-ons from affecting your other projects.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <div class="d-flex gap-3">
+                        <span class="step-number rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center fw-bold">3</span>
+                        <div class="w-100">
+                            <h3 class="h5">Install Flask</h3>
+                            <p>Open the IDE's terminal for the project and install Flask using the selected interpreter:</p>
+                            <pre class="bg-light border rounded p-3 mb-0"><code>python -m pip install Flask</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <div class="d-flex gap-3">
+                        <span class="step-number rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center fw-bold">4</span>
+                        <div class="w-100">
+                            <h3 class="h5">Run the website</h3>
+                            <p>After creating the <code>app.py</code> file shown below, start it from the project terminal:</p>
+                            <pre class="bg-light border rounded p-3 mb-0"><code>python app.py</code></pre>
+                            <p class="text-secondary small mt-2 mb-0">Once the routes and templates below are in place, keep the server running and open the local address printed in the terminal.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="mb-5" aria-labelledby="routes-heading">
+        <div class="mb-4">
+            <p class="text-primary fw-semibold mb-1">Build the site</p>
+            <h2 id="routes-heading" class="h3">Add routes and templates</h2>
+            <p class="text-secondary mb-0">Flask routes decide which template to render. Jinja lets both pages share one layout.</p>
+        </div>
+
+        <article class="card border-0 shadow-sm mb-3">
+            <div class="card-body p-4">
+                <h3 class="h5">Create <code>app.py</code></h3>
+                <p>At the project root, add these two routes. Each <code>@app.route(...)</code> connects a URL path to the view function below it, so a request for <code>/other</code> runs <code>other()</code>. Flask uses the function name as its endpoint, which <code>url_for('other')</code> can use to build the URL without hard-coding the path.</p>
+                <pre class="bg-light border rounded p-3 mb-0"><code>from flask import Flask, render_template
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return render_template("index.html")
+
+@app.route("/other")
+def other():
+    return render_template("other.html")
+
+if __name__ == "__main__":
+    app.run()</code></pre>
+            </div>
+        </article>
+
+        <article class="card border-0 shadow-sm mb-3">
+            <div class="card-body p-4">
+                <h3 class="h5">Create the templates folder</h3>
+                <p>Flask looks for templates in a folder named <code>templates</code> beside <code>app.py</code>. Create this structure:</p>
+                <pre class="bg-light border rounded p-3 mb-0"><code>flask_site/
+├── app.py
+└── templates/
+    ├── layout.html
+    ├── index.html
+    └── other.html</code></pre>
+            </div>
+        </article>
+
+        <article class="card border-0 shadow-sm mb-3">
+            <div class="card-body p-4">
+                <h3 class="h5">Create <code>templates/layout.html</code></h3>
+                <p>This shared layout loads Bootstrap and defines a named content block. It is the parent template: the block marks where each page's own content will go, while the rest of the layout is shared.</p>
+                <pre class="bg-light border rounded p-3 mb-0"><code>&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+    &lt;title&gt;My Flask Site&lt;/title&gt;
+    &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom"&gt;
+        &lt;div class="container"&gt;
+            &lt;a class="navbar-brand" href="{{ url_for('home') }}"&gt;Flask Site&lt;/a&gt;
+            &lt;button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNavbar" aria-controls="siteNavbar" aria-expanded="false" aria-label="Toggle navigation"&gt;
+                &lt;span class="navbar-toggler-icon"&gt;&lt;/span&gt;
+            &lt;/button&gt;
+            &lt;div class="collapse navbar-collapse" id="siteNavbar"&gt;
+                &lt;ul class="navbar-nav ms-auto"&gt;
+                    &lt;li class="nav-item"&gt;
+                        &lt;a class="nav-link" href="{{ url_for('home') }}"&gt;Home&lt;/a&gt;
+                    &lt;/li&gt;
+                    &lt;li class="nav-item"&gt;
+                        &lt;a class="nav-link" href="{{ url_for('other') }}"&gt;Other&lt;/a&gt;
+                    &lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/nav&gt;
+    &lt;main class="container py-4"&gt;
+        {% block content %}{% endblock %}
+    &lt;/main&gt;
+    &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+        </article>
+
+        <div class="row g-3">
+            <div class="col-12 col-lg-6">
+                <article class="card border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+                        <h3 class="h5">Create <code>templates/index.html</code></h3>
+                        <p>Start with <code>extends</code> to use the layout, then fill its <code>content</code> block. The block name must match the one in <code>layout.html</code>.</p>
+                        <pre class="bg-light border rounded p-3 mb-0"><code>{% extends "layout.html" %}
+
+{% block content %}
+    &lt;h1&gt;Home&lt;/h1&gt;
+    &lt;p&gt;Welcome to my Flask site.&lt;/p&gt;
+{% endblock %}</code></pre>
+                    </div>
+                </article>
+            </div>
+            <div class="col-12 col-lg-6">
+                <article class="card border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+                        <h3 class="h5">Create <code>templates/other.html</code></h3>
+                        <p>This page overrides the same block with different content; the shared navigation and other layout markup remain in place.</p>
+                        <pre class="bg-light border rounded p-3 mb-0"><code>{% extends "layout.html" %}
+
+{% block content %}
+    &lt;h1&gt;Other page&lt;/h1&gt;
+    &lt;p&gt;This page uses the same layout.&lt;/p&gt;
+{% endblock %}</code></pre>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <aside class="alert alert-primary mt-4 mb-0" role="note">
+            Save the files, then run <code>python app.py</code> in the project terminal. Visit <code>http://127.0.0.1:5000/</code> for the home page and <code>http://127.0.0.1:5000/other</code> for the other page.
+        </aside>
+    </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
