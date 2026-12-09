@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="687e4798-f7e1-495b-82ee-e517c4e25ecb" name="Changes" comment="[commit to git]">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/photos/createProject.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;minecraftjmh30-boop&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/minecraftjmh30-boop/technicalReportingFinal.git&quot;,
+    &quot;accountId&quot;: &quot;4488dd94-5e7c-4fa6-90bb-7be9614d236d&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.00177249835023" />
+      <entry key="MS500" value="1.2830540496072065" />
+      <entry key="S2" value="2.1691414180630515" />
+      <entry key="S5" value="3.4936423965379273" />
+      <entry key="S10" value="4.486346895177319" />
+      <entry key="S30" value="6.460482649111034" />
+      <entry key="S60" value="10.087755724560896" />
+      <entry key="M2" value="16.98247733900014" />
+      <entry key="M5" value="28.64062618226361" />
+      <entry key="M10" value="37.93852316535505" />
+      <entry key="M15" value="45.13850151672495" />
+      <entry key="M30" value="63.92586385224" />
+      <entry key="H1" value="91.81980147031142" />
+      <entry key="H2" value="122.50275218816002" />
+      <entry key="H4" value="147.1035905608099" />
+      <entry key="D1" value="175.27705901863808" />
+      <entry key="W1" value="181.01430456887468" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9154178806910348" />
+      <entry key="MS500" value="1.2589841539494357" />
+      <entry key="S2" value="2.158286201060457" />
+      <entry key="S5" value="3.4864606460621217" />
+      <entry key="S10" value="4.481605714541096" />
+      <entry key="S30" value="6.457134547180769" />
+      <entry key="S60" value="10.084494139286122" />
+      <entry key="M2" value="16.97958667771572" />
+      <entry key="M5" value="28.63862750059213" />
+      <entry key="M10" value="37.937132882605965" />
+      <entry key="M15" value="45.137377073499366" />
+      <entry key="M30" value="63.92507593583843" />
+      <entry key="H1" value="91.81925514732872" />
+      <entry key="H2" value="122.50239709665207" />
+      <entry key="H4" value="147.10338024823548" />
+      <entry key="D1" value="175.27701770591975" />
+      <entry key="W1" value="181.0142984847396" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3N6g8sB8gL5HTXDRBsjjV93uGKT" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "/home/jackhackett/WebstormProjects/playbook",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "vcs.Git"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/photos" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="687e4798-f7e1-495b-82ee-e517c4e25ecb" name="Changes" comment="" />
+      <created>1792686047774</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1792686047774</updated>
+      <workItem from="1792686048829" duration="787000" />
+      <workItem from="1796572775892" duration="4096000" />
+      <workItem from="1796688703425" duration="4000" />
+      <workItem from="1796842675095" duration="1962000" />
+    </task>
+    <task id="LOCAL-00001" summary="[commit to git]">
+      <option name="closed" value="true" />
+      <created>1796579861380</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796579861381</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="[commit to git]" />
+    <option name="LAST_COMMIT_MESSAGE" value="[commit to git]" />
+  </component>
+</project>

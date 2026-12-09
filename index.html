@@ -64,6 +64,7 @@
                         <div>
                             <h3 class="h5">Choose Python for this project</h3>
                             <p class="mb-0">When IntelliJ asks which Python to use, choose one from the list. If it offers to create a virtual environment (a separate place to keep this project's add-ons), choose that. This keeps those add-ons from affecting your other projects.</p>
+                            <img src="photos/createProject.png" class="img-fluid rounded border mt-3" alt="IntelliJ IDEA New Project window with Python selected and a project virtual environment configured">
                         </div>
                     </div>
                 </div>
@@ -75,7 +76,7 @@
                         <span class="step-number rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center fw-bold">3</span>
                         <div class="w-100">
                             <h3 class="h5">Install Flask</h3>
-                            <p>Open the IDE's terminal for the project and install Flask using the selected interpreter:</p>
+                            <p>Open the IDE's terminal (alt + F12) for the project and install Flask using the selected interpreter:</p>
                             <pre class="bg-light border rounded p-3 mb-0"><code>python -m pip install Flask</code></pre>
                         </div>
                     </div>
@@ -107,9 +108,12 @@
 
         <article class="card border-0 shadow-sm mb-3">
             <div class="card-body p-4">
-                <h3 class="h5">Create <code>app.py</code></h3>
-                <p>At the project root, add these two routes. Each <code>@app.route(...)</code> connects a URL path to the view function below it, so a request for <code>/other</code> runs <code>other()</code>. Flask uses the function name as its endpoint, which <code>url_for('other')</code> can use to build the URL without hard-coding the path.</p>
-                <pre class="bg-light border rounded p-3 mb-0"><code>from flask import Flask, render_template
+                <div class="d-flex gap-3">
+                    <span class="step-number rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center fw-bold">1</span>
+                    <div class="w-100">
+                        <h3 class="h5" id="app-heading">Create <code>app.py</code></h3>
+                        <p>At the project root, add these two routes. Each <code>@app.route(...)</code> connects a URL path to the view function below it, so a request for <code>/other</code> runs <code>other()</code>. Flask uses the function name as its endpoint, which <code>url_for('other')</code> can use to build the URL without hard-coding the path.</p>
+                        <pre class="bg-light border rounded p-3 mb-0"><code>from flask import Flask, render_template
 
 app = Flask(__name__)
 
@@ -123,27 +127,37 @@ def other():
 
 if __name__ == "__main__":
     app.run()</code></pre>
+                    </div>
+                </div>
             </div>
         </article>
 
         <article class="card border-0 shadow-sm mb-3">
             <div class="card-body p-4">
-                <h3 class="h5">Create the templates folder</h3>
-                <p>Flask looks for templates in a folder named <code>templates</code> beside <code>app.py</code>. Create this structure:</p>
-                <pre class="bg-light border rounded p-3 mb-0"><code>flask_site/
+                <div class="d-flex gap-3">
+                    <span class="step-number rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center fw-bold">2</span>
+                    <div class="w-100">
+                        <h3 class="h5" id="templates-heading">Create the templates folder</h3>
+                        <p>Flask looks for templates in a folder named <code>templates</code> beside <code>app.py</code>. Create this structure:</p>
+                        <pre class="bg-light border rounded p-3 mb-0"><code>flask_site/
 ├── app.py
 └── templates/
     ├── layout.html
     ├── index.html
     └── other.html</code></pre>
+                    </div>
+                </div>
             </div>
         </article>
 
         <article class="card border-0 shadow-sm mb-3">
             <div class="card-body p-4">
-                <h3 class="h5">Create <code>templates/layout.html</code></h3>
-                <p>This shared layout loads Bootstrap and defines a named content block. It is the parent template: the block marks where each page's own content will go, while the rest of the layout is shared.</p>
-                <pre class="bg-light border rounded p-3 mb-0"><code>&lt;!doctype html&gt;
+                <div class="d-flex gap-3">
+                    <span class="step-number rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center fw-bold">3</span>
+                    <div class="w-100">
+                        <h3 class="h5" id="layout-heading">Create <code>templates/layout.html</code></h3>
+                        <p>This shared layout loads Bootstrap and defines a named content block. It is the parent template: the block marks where each page's own content will go, while the rest of the layout is shared.</p>
+                        <pre class="bg-light border rounded p-3 mb-0"><code>&lt;!doctype html&gt;
 &lt;html lang="en"&gt;
 &lt;head&gt;
     &lt;meta charset="utf-8"&gt;
@@ -176,6 +190,8 @@ if __name__ == "__main__":
     &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"&gt;&lt;/script&gt;
 &lt;/body&gt;
 &lt;/html&gt;</code></pre>
+                    </div>
+                </div>
             </div>
         </article>
 
@@ -183,28 +199,38 @@ if __name__ == "__main__":
             <div class="col-12 col-lg-6">
                 <article class="card border-0 shadow-sm h-100">
                     <div class="card-body p-4">
-                        <h3 class="h5">Create <code>templates/index.html</code></h3>
-                        <p>Start with <code>extends</code> to use the layout, then fill its <code>content</code> block. The block name must match the one in <code>layout.html</code>.</p>
-                        <pre class="bg-light border rounded p-3 mb-0"><code>{% extends "layout.html" %}
+                        <div class="d-flex gap-3">
+                            <span class="step-number rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center fw-bold">4</span>
+                            <div class="w-100">
+                                <h3 class="h5" id="pages-heading">Create <code>templates/index.html</code></h3>
+                                <p>Start with <code>extends</code> to use the layout, then fill its <code>content</code> block. The block name must match the one in <code>layout.html</code>.</p>
+                                <pre class="bg-light border rounded p-3 mb-0"><code>{% extends "layout.html" %}
 
 {% block content %}
     &lt;h1&gt;Home&lt;/h1&gt;
     &lt;p&gt;Welcome to my Flask site.&lt;/p&gt;
 {% endblock %}</code></pre>
+                            </div>
+                        </div>
                     </div>
                 </article>
             </div>
             <div class="col-12 col-lg-6">
                 <article class="card border-0 shadow-sm h-100">
                     <div class="card-body p-4">
-                        <h3 class="h5">Create <code>templates/other.html</code></h3>
-                        <p>This page overrides the same block with different content; the shared navigation and other layout markup remain in place.</p>
-                        <pre class="bg-light border rounded p-3 mb-0"><code>{% extends "layout.html" %}
+                        <div class="d-flex gap-3">
+                            <span class="step-number rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center fw-bold">5</span>
+                            <div class="w-100">
+                                <h3 class="h5">Create <code>templates/other.html</code></h3>
+                                <p>This page overrides the same block with different content; the shared navigation and other layout markup remain in place.</p>
+                                <pre class="bg-light border rounded p-3 mb-0"><code>{% extends "layout.html" %}
 
 {% block content %}
     &lt;h1&gt;Other page&lt;/h1&gt;
     &lt;p&gt;This page uses the same layout.&lt;/p&gt;
 {% endblock %}</code></pre>
+                            </div>
+                        </div>
                     </div>
                 </article>
             </div>
